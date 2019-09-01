@@ -1,2 +1,2 @@
-Welcome to the MpApt wiki!
-https://github.com/Foso/MpApt/wiki/How-to-write-a-Kotlin-Compiler-Plugin
+* [How to write a Kotlin Compiler Plugin](https://github.com/Foso/MpApt/wiki/How-to-write-a-Kotlin-Compiler-Plugin)
+* [How to debug Kotlin Compiler Plugin](https://github.com/Foso/MpApt/wiki/How-to-debug-Kotlin-Compiler-Plugin)
