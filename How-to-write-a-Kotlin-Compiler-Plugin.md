@@ -29,7 +29,8 @@ If you want to write a Plugin for Native compiler, add:
 ```
        
 2.2) Add AutoService
-AutoService will generate the Metainf file for you
+https://github.com/google/auto/tree/master/service
+You don't have use it, but AutoService will generate the META-INF file for you
 ```groovy
     compileOnly "com.google.auto.service:auto-service:1.0-rc6"
     kapt "com.google.auto.service:auto-service:1.0-rc6"
