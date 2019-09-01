@@ -1,4 +1,3 @@
-# How to write a Kotlin Compiler Plugin
 
 1) Create a normal Kotlin-Jvm Project with Gradle
 2) 1)Add the compiler as dependency
