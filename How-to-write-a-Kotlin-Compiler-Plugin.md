@@ -69,7 +69,7 @@ open class CommonComponentRegistrar : ComponentRegistrar {
 If you are using AutoService add @AutoService(ComponentRegistrar::class)
 on top of your class 
 
-4) Use the "install" gradle task, to build your compiler plugin.
+4) Use the "install" gradle task, to build your compiler plugin. If you want to use your plugin from a Gradle plugin, take a look at * [How to use a Kotlin Compiler from Gradle Plugin](https://github.com/Foso/MpApt/wiki/How-to-use-a-Kotlin-Compiler-from-Gradle-Plugin)
 
 
   
