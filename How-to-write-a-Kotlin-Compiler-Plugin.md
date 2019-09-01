@@ -1,3 +1,4 @@
+> :information_source: Please be aware that the Kotlin Compiler still doesn’t have any stable API and there is no backwards compatibility guaranteed. Kotlin versions above 1.3.50 can have all totally different API.
 
 1) Create a normal Kotlin-Jvm Project with Gradle
 2) 1)Add the compiler as dependency
