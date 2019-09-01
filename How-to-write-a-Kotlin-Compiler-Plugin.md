@@ -68,4 +68,7 @@ open class CommonComponentRegistrar : ComponentRegistrar {
 If you are using AutoService add @AutoService(ComponentRegistrar::class)
 on top of your class 
 
+4) Use the "install" gradle task, to build your compiler plugin.
+
+
   
