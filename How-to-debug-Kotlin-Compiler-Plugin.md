@@ -2,7 +2,11 @@
 * Add this to your gradle.properties file:
 <kbd>kotlin.native.jvmArgs=-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5006</kbd>
 
-* Create a Remote Run Configuration 
+* Create a Remote Run Configuration and add:
+<kbd>-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5006</kbd>
+
+to the "Command line arguments for remote JVM"
+
 <p align="left">
   <img src ="https://raw.githubusercontent.com/Foso/MpApt/master/docs/images/KonanDebug.png" height=500 />
 </p>
@@ -17,7 +21,10 @@
 
 # Kotlin JVM/JS
 
-* Create a Remote Run Configuration 
+* Create a Remote Run Configuration and add:
+<kbd>-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005</kbd>
+to the "Command line arguments for remote JVM"
+
 <p align="left">
   <img src ="https://raw.githubusercontent.com/Foso/MpApt/master/docs/images/kotlincompilerdebug.png" height=500 />
 </p>
