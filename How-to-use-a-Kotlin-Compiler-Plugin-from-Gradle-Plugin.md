@@ -75,3 +75,28 @@ You can only start compiler plugins for Kotlin JS/JVM here
     )
 ```
 the same as above, but here you can only set Kotlin Native Plugins
+
+5) Add configuration to your build.gradle
+```kotlin
+  
+group = "de.jensklingenberg"
+archivesBaseName = "mpapt-gradle"
+version = "1.0.0"
+
+install {
+    repositories.mavenInstaller {
+        pom.artifactId = archivesBaseName
+    }
+}
+
+gradlePlugin {
+    plugins {
+        simplePlugin {
+            id = "de.jensklingenberg.mpapt" // users will do `apply plugin: "de.jensklingenberg.mpapt"`
+            implementationClass = "de.jensklingenberg.mpapt.MpAptGradlePlugin" // entry-point class
+        }
+    }
+}
+```
+
+6) Use the install task to create the plugin
