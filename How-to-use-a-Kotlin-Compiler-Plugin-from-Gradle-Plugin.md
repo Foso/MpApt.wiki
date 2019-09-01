@@ -1,3 +1,6 @@
+* You can find example code here:
+[Gradle Plugin](https://github.com/Foso/MpApt/tree/master/buildSrc)
+
 1) Create a usual Kotlin-Jvm project
 2) Add dependencies:
 
