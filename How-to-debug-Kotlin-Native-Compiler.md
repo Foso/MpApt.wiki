@@ -1,3 +1,0 @@
-Add this to your gradle.properties file:
-kotlin.native.jvmArgs=-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5006
-
