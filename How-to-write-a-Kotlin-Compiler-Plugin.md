@@ -59,6 +59,7 @@ install {
 
 3) Create a ComponentRegistrar
 Create a new Kotlin Class which implements org.jetbrains.kotlin.compiler.plugin.ComponentRegistrar 
+
 The ComponentRegistrar is the first entry class of your compiler plugin
 ```groovy
      @AutoService(ComponentRegistrar::class)
