@@ -19,11 +19,11 @@ dependencies {
 }
 ```
 
-If you want to write a Plugin for JS/JVM compiler, add:
+If you want to write a plugin for JS/JVM compiler, add:
 ```groovy
        compileOnly "org.jetbrains.kotlin:kotlin-compiler-embeddable"
 ```
-If you want to write a Plugin for Native compiler, add:
+If you want to write a plugin for Native compiler, add:
 ```groovy
         compileOnly "org.jetbrains.kotlin:kotlin-compiler"
 ```
